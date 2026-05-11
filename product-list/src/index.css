@@ -1,0 +1,233 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Brand blue: #1F71FC and its scale */
+  --blue-50:   #eef4ff;
+  --blue-100:  #d9e8ff;
+  --blue-200:  #b3d1ff;
+  --blue-400:  #6aaafe;
+  --blue-500:  #1F71FC;
+  --blue-600:  #1F71FC;
+  --blue-700:  #1558d4;
+  --blue-800:  #1044aa;
+  --blue-900:  #0b2f7a;
+
+  --text:         #475569;
+  --text-h:       #0f172a;
+  --text-muted:   #94a3b8;
+  --bg:           #f4f7ff;
+  --card-bg:      #ffffff;
+  --border:       #dde6f5;
+  --accent:       #1F71FC;
+  --accent-hover: #1558d4;
+  --accent-light: #eef4ff;
+  --shadow-sm:    0 1px 3px rgba(0,0,0,.07), 0 1px 2px rgba(0,0,0,.04);
+  --shadow-md:    0 4px 16px rgba(31,113,252,.15), 0 2px 4px rgba(0,0,0,.05);
+  --radius:       12px;
+
+  font-family: 'Figtree', system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Figtree', sans-serif;
+  font-weight: 600;
+  color: var(--text-h);
+  margin: 0 0 0.5rem;
+  line-height: 1.25;
+}
+
+h2 { font-size: 1.6rem; }
+h3 { font-size: 1.25rem; }
+
+p { margin: 0; }
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+}
+a:hover { color: var(--accent-hover); text-decoration: underline; }
+
+/* ── Bootstrap overrides ── */
+
+/* Navbar */
+.navbar.bg-dark {
+  background: var(--blue-900) !important;
+  border-bottom: 1px solid var(--blue-800);
+  box-shadow: var(--shadow-sm);
+}
+.navbar-brand {
+  font-weight: 700 !important;
+  font-size: 1.15rem !important;
+  letter-spacing: -0.3px;
+}
+.nav-link {
+  font-weight: 500 !important;
+  opacity: 0.82;
+  transition: opacity .2s;
+}
+.nav-link:hover { opacity: 1 !important; }
+
+/* Buttons */
+.btn-primary,
+.btn-secondary,
+.btn-success {
+  font-family: 'Figtree', sans-serif !important;
+  font-weight: 600 !important;
+  border-radius: 8px !important;
+  padding: 0.5rem 1.25rem !important;
+  transition: all .2s !important;
+  letter-spacing: 0.01em !important;
+}
+.btn-primary,
+.btn-secondary {
+  background: var(--accent) !important;
+  border-color: var(--accent) !important;
+  color: #fff !important;
+}
+.btn-primary:hover,
+.btn-secondary:hover {
+  background: var(--accent-hover) !important;
+  border-color: var(--accent-hover) !important;
+  box-shadow: var(--shadow-md) !important;
+}
+.btn-success {
+  background: #16a34a !important;
+  border-color: #16a34a !important;
+}
+.btn-success:hover {
+  background: #15803d !important;
+  border-color: #15803d !important;
+}
+
+/* Form controls */
+.form-control,
+.form-select {
+  font-family: 'Figtree', sans-serif !important;
+  border-radius: 8px !important;
+  border-color: var(--border) !important;
+  font-size: 0.95rem !important;
+  padding: 0.5rem 0.85rem !important;
+  transition: border-color .2s, box-shadow .2s !important;
+  background-color: #fff !important;
+}
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 0 3px rgba(31,113,252,.18) !important;
+}
+.form-label {
+  font-weight: 500 !important;
+  color: var(--text-h) !important;
+  font-size: 0.9rem !important;
+  margin-bottom: 0.35rem !important;
+}
+
+/* Alerts */
+.alert {
+  border-radius: 8px !important;
+  font-size: 0.9rem !important;
+  font-family: 'Figtree', sans-serif !important;
+}
+.alert-info {
+  background: var(--blue-50) !important;
+  border-color: var(--blue-200) !important;
+  color: var(--blue-800) !important;
+}
+
+/* Cards */
+.card {
+  border-radius: var(--radius) !important;
+  border-color: var(--border) !important;
+  box-shadow: var(--shadow-sm) !important;
+  font-family: 'Figtree', sans-serif !important;
+}
+.card-title {
+  font-weight: 600 !important;
+  color: var(--text-h) !important;
+}
+
+/* Tables */
+.table {
+  font-family: 'Figtree', sans-serif !important;
+  font-size: 0.93rem !important;
+}
+.table-dark th {
+  background: var(--blue-900) !important;
+  border-color: var(--blue-800) !important;
+}
+
+/* ── Auth pages ── */
+.auth-wrapper {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  background: linear-gradient(145deg, #eef4ff 0%, #dde9ff 100%);
+}
+
+.auth-card {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+  padding: 2.5rem 2.25rem;
+  width: 100%;
+  max-width: 420px;
+  border: 1px solid var(--border);
+}
+
+.auth-card h2 {
+  font-size: 1.75rem;
+  margin-bottom: 0.25rem;
+  color: var(--blue-900);
+}
+
+.auth-subtitle {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  margin-bottom: 1.75rem;
+  display: block;
+}
+
+.auth-footer {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.auth-divider {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 1.5rem 0;
+}
+
+/* ── Page content ── */
+.page-content {
+  padding: 2rem;
+  max-width: 960px;
+  margin: 0 auto;
+  width: 100%;
+}
